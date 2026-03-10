@@ -1,0 +1,51 @@
+main section>div{margin: 0 auto; width: 1400px}
+section.faq_top{ background: #f4efeb}
+.faq_top .now{position: relative;height:231px;padding: 38px 0;box-sizing: border-box}
+.faq_top .now h2{ position: absolute;top: 50%;left: 50%;font-size: 28px; transform: translate(-50%,-50%)}
+.faq_top .now h2:before{content: "";position: absolute;left: 50%;top:-33px; width: 40px;height: 4px;background: #957963;border-radius: 2px;transform: translateX(-50%)}
+.faq_top .now ul li{float: left; color: #777}
+.faq_top .now ul li:last-child{ color: #333}
+.faq_top .now ul li:after{ content: ">";display: inline-block;padding: 0 10px 0}
+.faq_top .now ul li:last-child:after{ display: none}
+.faq_top .now ul li a{ color: #777}
+.faq_top .now a{ display: none;}
+
+.faq_btm .search{position: relative;margin: 0 auto;padding: 64px 0; width: 928px}
+.faq_btm .search input{ height: 57px;border: 0;border-bottom: 1px solid #ddd;border-radius: 0}
+input[type=text]:focus{ border-color: #000}
+.faq_btm .search input::-webkit-input-placeholder{ font-size:28px; line-height:100%;}
+.faq_btm .search a{position: absolute; right: 0;top: 50%;font-size: 0;transform: translateY(-50%)}
+.faq_btm .search a i{ font-size: 26px;color: #000}
+.faq_btm .select { display: none}
+.tab ul{position: relative;border: 1px solid #e2e2e2}
+.tab ul:before{content: "";position: absolute;top: 50%;width: 100%;height: 1px;background: #e2e2e2; transform: translateY(-50%)}
+.tab ul li{float: left;width: 25%;height: 58px;line-height: 58px;text-align: center;}
+.tab ul li.on{ background: #957963}
+.tab ul li.on a{ color: #fff}
+.tab ul li a{display: block}
+.tab_con{ padding-top: 50px}
+.tab_con>ul{border-top: 2px solid #000;box-sizing: border-box;}
+.tab_con>ul>li{position: relative}
+.tab_con>ul>li>a{ display: flex; height: 70px; border-bottom: 1px solid #a4a4a4;line-height: 70px;}
+.tab_con>ul>li>a span{ flex: 1;}
+.tab_con>ul>li>a span:nth-child(1){flex: none;width: 74px;text-align: center}
+.tab_con>ul>li>a span:nth-child(2){flex: none;width: 120px;text-align: center}
+.tab_con>ul>li>a span:nth-child(3){text-indent: 42px}
+.tab_con>ul>li>a .arrow{flex: none;width: 74px;text-align: center;}
+.tab_con>ul>li a .arrow i{transition: all .3s;}
+.tab_con>ul>li.on a span:nth-child(4) i{transform: rotate(180deg);}
+.tab_con>ul>li>div{display: none; background: #ddd;border-bottom: 1px solid #bbb;}
+.tab_con>ul>li>div ul{ display: flex;padding: 38px 0;}
+.tab_con>ul>li>div ul li{ flex: 1;}
+.tab_con>ul>li>div ul li:first-child{ flex: none;width: 120px;text-indent: 30px}
+.tab_con>ul>li>div ul li strong{ display: block;line-height: 28px;}
+.tab_con>ul>li>div ul li p{ text-indent: 10px;}
+.now_page{position: relative;padding: 50px 0 100px;text-align: center;font-size: 0}
+.now_page h3{ font-size: 0}
+.now_page a{ font-size: 0}
+.now_page a.prev{ margin-right: 30px;}
+.now_page a.next{ margin-left: 30px;}
+.now_page a i{ font-size: 18px;}
+.now_page span{display: inline-block; width: 40px;height: 40px;background: #a63030;line-height: 40px;border-radius: 40px;text-align: center; font-size: 16px;color: #fff;}
+
+

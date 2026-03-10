@@ -1,0 +1,366 @@
+.visual img {
+  width: 100%;
+  margin: 0 auto;
+}
+.now > ul {
+  display: flex;
+  padding: 0 25px 0;
+  width: 100%;
+  height: 76px;
+  box-sizing: border-box;
+  background: fff;
+}
+.now > ul > li {
+  float: left;
+  color: #878787;
+  font-size: 12px;
+}
+.now > ul > li > a {
+  position: relative;
+}
+.now > ul > li > a:after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: 50%;
+  transform: translate(0, -50%);
+  width: 1px;
+  height: 31px;
+  background: #a8a8a8;
+}
+.now .home > a {
+  display: block;
+  width: 67px;
+  height: 76px;
+  background: url(../images/ico_home.png) no-repeat 27px 32px;
+  color: transparent;
+}
+.now .home:hover > a {
+  background: url(../images/ico_homeHover.png) no-repeat 27px 32px #1429a0;
+}
+.now > ul > li:hover > a:after {
+  display: none;
+}
+.now > ul > li > a:not(.home) {
+  display: block;
+  padding: 0 0 0 20px;
+  width: 220px;
+  height: 76px;
+  background: url(../images/bu_nowArrowDown.png) no-repeat 187px 36px;
+  line-height: 76px;
+  box-sizing: border-box;
+  font-size: 11px;
+  color: #a8a8a8;
+  transition: all 0.2s;
+}
+
+.now > ul > li:last-child > a:after {
+  display: none;
+}
+/* .now>ul>li:hover>a:not(.home){ background: url(../images/bu_nowArrowUp.png) no-repeat 187px 36px#1429a0;color: #fff;} */
+.topContent {
+  position: relative;
+  padding: 107px 0 297px;
+  background: #e5e5e5;
+  z-index: 0;
+}
+.topContent > div.wrap {
+  width: 1180px;
+  margin: 0 auto;
+}
+.topContent h2 {
+  padding: 0 0 124px;
+  font-size: 49px;
+  color: #333;
+  text-align: center;
+  line-height: 100%;
+}
+.topContent .txt2 > div {
+  float: left;
+}
+.topContent .howTo span {
+  display: inline-block;
+  padding: 0 0 19px;
+  font-size: 26px;
+  color: #1428a0;
+  line-height: 100%;
+  border-bottom: 3px solid #1428a0;
+}
+.topContent .howToText {
+  padding: 73px 0 102px 285px;
+  line-height: 30px;
+}
+.line {
+  position: absolute;
+  top: 661px;
+  margin: 0 auto;
+  width: 100%;
+  height: 2px;
+  background: #1428a0;
+  z-index: -1;
+}
+.topContent .process {
+  display: table;
+  padding: 0 0 92px;
+  width: 100%;
+  align-items: center;
+}
+.topContent .process li {
+  display: table-cell;
+  padding: 204px 0 0;
+  width: 16.666%;
+  height: 40px;
+  font-size: 15px;
+  color: #1428a0;
+  vertical-align: middle;
+  text-align: center;
+}
+.topContent .process li:nth-child(2n) {
+  color: #333;
+}
+.topContent .process li.images1 {
+  background: url(../images/ico_joinUs1.png) no-repeat center 0;
+}
+.topContent .process li.images2 {
+  background: url(../images/ico_joinUs2.png) no-repeat center 0;
+}
+.topContent .process li.images3 {
+  background: url(../images/ico_joinUs3.png) no-repeat center 0;
+}
+.topContent .process li.images4 {
+  background: url(../images/ico_joinUs4.png) no-repeat center 0;
+}
+.topContent .process li.images5 {
+  background: url(../images/ico_joinUs5.png) no-repeat center 0;
+}
+.topContent .process li.images6 {
+  background: url(../images/ico_joinUs6.png) no-repeat center 0;
+}
+
+.topContent .txt3 h3 {
+  font-size: 14px;
+  color: #333;
+  line-height: 100%;
+}
+.topContent .txt3 p {
+  padding: 20px 0 46px;
+  font-size: 12px;
+  color: #666;
+  line-height: 100%;
+}
+.topContent .newWindow {
+  text-align: center;
+  padding: 0 0 37px;
+}
+.topContent .newWindow a {
+  display: inline-block;
+  width: 380px;
+  height: 80px;
+  background: #1428a0;
+  font-size: 14px;
+  color: #fff;
+  text-align: center;
+  line-height: 80px;
+}
+.topContent .newWindow:hover a {
+  background: #fff;
+  border: 2px solid #1428a0;
+  color: #1428a0;
+  box-sizing: border-box;
+}
+.topContent .newWindow a:after {
+  content: "";
+  display: inline-block;
+  margin: 0 0 0 23px;
+  width: 25px;
+  height: 6px;
+  background: url(../images/bu_arrowJoinUs1.png) no-repeat center;
+  transition: all 0.2s;
+}
+.topContent .newWindow:hover a:after {
+  margin: 0 0 0 25px;
+  background: url(../images/bu_arrowJoinUsHover1.png) no-repeat center;
+}
+.topContent em {
+  display: block;
+  text-align: center;
+  font-size: 12px;
+  color: #636363;
+}
+.topContent em span {
+  color: #1a2ea2;
+}
+.bottomContent {
+  background: #1428a0;
+}
+.bottomContent > div {
+  width: 1180px;
+  margin: 0 auto;
+}
+.bottomContent > div > div {
+  position: relative;
+  top: -150px;
+}
+.bottomContent h2 {
+  padding: 0 0 32px;
+  color: #333;
+  font-size: 14px;
+}
+.bottomContent ul * {
+  transition: all 0.2s;
+}
+.bottomContent ul li {
+  float: left;
+}
+.bottomContent ul li.images1 {
+  margin: 0 20px 0 0;
+}
+.bottomContent ul li a img {
+  z-index: 29;
+}
+.bottomContent ul li a {
+  position: relative;
+  display: block;
+}
+.bottomContent ul li a.images2_1 {
+  width: 580px;
+  height: 256px;
+  overflow: hidden;
+}
+.bottomContent ul li:hover a.images2_1 {
+  background: rgba(0, 0, 0, 0.5);
+}
+.bottomContent ul li:hover a.images2_1 img {
+  transform: scale(1.1);
+}
+.bottomContent ul li a.images2_1:before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0);
+  z-index: 9;
+  transition: all 0.5s;
+}
+.bottomContent ul li a.images2_1:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  top: 50%;
+  z-index: 10;
+  transform: translate(-50%, -50%);
+  width: 49px;
+  height: 49px;
+  background: url(../images/bu_joinPlusMore.png) no-repeat center;
+  opacity: 0;
+  transform: rotate(-90deg);
+  transition: all 0.5s;
+}
+.bottomContent ul li:hover a.images2_1:after {
+  transform: rotate(0deg);
+  opacity: 1;
+}
+.bottomContent ul li:hover a.images2_1:before {
+  background: rgba(0, 0, 0, 0.5);
+}
+.bottomContent ul li p {
+  padding: 24px 0 0;
+  font-size: 19px;
+  color: #fff;
+}
+.bottomContent ul li p:after {
+  content: "";
+  display: inline-block;
+  margin: 0 0 0 35px;
+  width: 35px;
+  height: 6px;
+  background: url(../images/bu_arrowJoinUs2.png) no-repeat center;
+  transition: all 0.2s;
+}
+.bottomContent ul li:hover p:after {
+  margin: 0 0 0 43px;
+}
+
+/* ì œì´ì¿¼ë¦¬ + CSS */
+.join {
+  position: relative;
+}
+.join .join2 {
+  display: none;
+  position: absolute;
+  background: #1428a0;
+  padding: 31px 0 8px;
+  width: 100%;
+  z-index: 10;
+}
+.join .join2 a {
+  position: relative;
+  margin: 0 20px 0;
+  font-size: 11px;
+  color: #fff;
+  line-height: 31px;
+}
+.join .join2 a {
+  height: 76px;
+  color: #fff;
+}
+.join .join2 a:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  bottom: -1px;
+  background: #fff;
+  transition: all 0.5s;
+}
+.join .join2 li:hover a:after {
+  left: 0;
+  width: 100%;
+  height: 1px;
+}
+
+.process {
+  position: relative;
+}
+.process .process2 {
+  display: none;
+  position: absolute;
+  background: #1428a0;
+  padding: 31px 0 8px;
+  width: 100%;
+  z-index: 10;
+}
+.process .process2 a {
+  position: relative;
+  margin: 0 20px 0;
+  font-size: 11px;
+  color: #fff;
+  line-height: 31px;
+}
+.process .process2 a:after {
+  content: "";
+  position: absolute;
+  left: 50%;
+  left: 50%;
+  width: 0;
+  height: 0;
+  bottom: -1px;
+  background: #fff;
+  transition: all 0.5s;
+}
+.process .process2 li:hover a:after {
+  left: 0;
+  width: 100%;
+  height: 1px;
+}
+/* .process .process2 .close a{position: absolute;bottom: -40px;left: 0;width: 100%; height: 40px;background: gray; border: 1px solid gray;color: #fff;text-align: center;line-height: 40px; box-sizing: border-box;} */
+.now > ul > li.on > a:not(.home) {
+  position: relative;
+  background: url(../images/bu_nowArrowUp.png) no-repeat 187px 36px #1428a0;
+  color: #fff;
+  transition: all 0.5s;
+}

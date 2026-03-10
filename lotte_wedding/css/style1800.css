@@ -1,0 +1,12 @@
+
+.header .right ul li{display: none; }
+.header .right li.search{display: block; padding-left: 24px}
+.header .right li.member{position: relative; display: block;}
+.header .right li.member a{ display: block;width: 36px;height: 110px; background: url(../img/ico_member_1800.png) no-repeat center;color: transparent;line-height: 110px;}
+.dep2{ left:-34px;width: 102%;}
+.search_slide>div .search2{ right: 414px;}
+
+/*ë¹¨ê°„ì  ë¡¯ë°ì›¨ë”© ë°˜ì‘í˜• ì²«íŽ˜ì´ì§€ ì¸ë±ìŠ¤*/
+.here.here1{ right: 130px;top: 40px;}
+.here.here3{ right: 259px;top: 17px;}
+.here.here4{display: none;}

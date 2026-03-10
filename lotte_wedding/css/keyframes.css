@@ -1,0 +1,43 @@
+/* 1024px ì¼ë•Œ ì˜¤í† ë°”ì´ bg */
+@keyframes backgroundposition { 
+    0%{background-position: 0% center;}
+    100%{background-position: 100% center;}
+}
+/* ì˜¤í† ë°”ì´ ì•¡ì…˜ */
+@keyframes move1{
+    0%{left:0;}
+    100%{left: 80%;}
+}
+/* ì˜¤í† ë°”ì´ ë¬´ë¹™ ( 1024px )  */
+@keyframes move2{
+    0%{left:0;}
+    100%{left: 60%;}
+}
+@keyframes move3{
+    0%{left:0;}
+    100%{left: 30%;}
+}
+@keyframes cloud_move{
+    100%{right: 100%;}
+}
+@keyframes bike_b{
+    0%{top:3px}
+    50%{top: 0;}
+    100%{top: -3px}
+}
+@keyframes bike_w{
+    0%{transform: rotate(0deg);}
+    100%{transform: rotate(360deg);}
+}
+@keyframes bike_b{
+    0%{left: -30px;top: 0;}
+    50%{left: -33px;top: 5px;}
+    100%{left: -30px;top: 0;}
+}
+
+/*ìš”ì†Œ í´ë¦­ ìœ ë„*/
+@keyframes click{
+    0%{transform: translateY(3px);}
+    50%{transform: translateY(-3px);}
+    100%{transform: translateY(3px);}
+}
